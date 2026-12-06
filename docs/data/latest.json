@@ -1,50 +1,126 @@
 {
- "generated_at_utc": "2026-12-05T07:36:49+00:00",
- "generated_at_beijing": "2026-12-05 15:36 (北京时间)",
- "date": "2026-12-05",
+ "generated_at_utc": "2026-12-06T07:23:27+00:00",
+ "generated_at_beijing": "2026-12-06 15:23 (北京时间)",
+ "date": "2026-12-06",
  "coins": {
   "BTC": {
    "frames": {
     "4h": {
-     "close": 44948.2,
-     "bar_time_utc": "2026-12-05T04:00:00+00:00",
+     "close": 43541.5,
+     "bar_time_utc": "2026-12-06T04:00:00+00:00",
      "score": {
       "srsi": {
-       "k": 6.7,
-       "d": 12.2,
-       "score": 8.8,
+       "k": 57.6,
+       "d": 41.1,
+       "score": 21.2,
        "max": 25
       },
       "macd": {
-       "dif": -3571.96,
-       "dea": -2586.66,
-       "hist": -985.3,
+       "dif": -3907.05,
+       "dea": -3632.65,
+       "hist": -274.41,
        "score": 7.5,
        "max": 25
       },
       "mfi": {
-       "value": 16.7,
-       "score": 12.0,
+       "value": 22.2,
+       "score": 7.0,
        "max": 20
       },
       "volume": {
-       "ratio_vs_ma20": 0.73,
-       "score": 5.6,
+       "ratio_vs_ma20": 0.33,
+       "score": 12.2,
        "max": 15
       },
       "supertrend": {
        "direction": "空",
-       "line": 52141.84,
+       "line": 50277.27,
        "score": 0.0,
        "max": 15
       },
       "adx": {
-       "value": 48.7,
-       "plus_di": 4.8,
-       "minus_di": 40.0,
+       "value": 56.6,
+       "plus_di": 7.5,
+       "minus_di": 33.1,
        "trend_strength": "强趋势"
       },
-      "total": 33.9,
+      "total": 47.9,
+      "signal": "观望"
+     },
+     "levels": {
+      "supports": [
+       {
+        "price": 40703.0,
+        "basis": "前低"
+       },
+       {
+        "price": 40000.0,
+        "basis": "整数关口"
+       },
+       {
+        "price": 30000.0,
+        "basis": "整数关口"
+       }
+      ],
+      "resistances": [
+       {
+        "price": 48091.0,
+        "basis": "EMA20"
+       },
+       {
+        "price": 50000.0,
+        "basis": "整数关口"
+       },
+       {
+        "price": 57332.0,
+        "basis": "前低+EMA100"
+       }
+      ]
+     },
+     "n_bars": 721,
+     "atr": 2291.67,
+     "atr_pct": 5.26
+    },
+    "1d": {
+     "close": 43541.5,
+     "bar_time_utc": "2026-12-06T00:00:00+00:00",
+     "score": {
+      "srsi": {
+       "k": 3.6,
+       "d": 11.8,
+       "score": 12.5,
+       "max": 25
+      },
+      "macd": {
+       "dif": -6146.07,
+       "dea": -4851.66,
+       "hist": -1294.41,
+       "score": 2.5,
+       "max": 25
+      },
+      "mfi": {
+       "value": 19.5,
+       "score": 12.0,
+       "max": 20
+      },
+      "volume": {
+       "ratio_vs_ma20": 0.39,
+       "score": 3.5,
+       "max": 15
+      },
+      "supertrend": {
+       "direction": "空",
+       "line": 55682.75,
+       "score": 0.0,
+       "max": 15
+      },
+      "adx": {
+       "value": 53.4,
+       "plus_di": 6.8,
+       "minus_di": 45.3,
+       "trend_strength": "强趋势"
+      },
+      "total": 30.5,
       "signal": "观望"
      },
      "levels": {
@@ -64,80 +140,8 @@
         "basis": "整数关口"
        },
        {
-        "price": 50732.0,
-        "basis": "前低"
-       },
-       {
-        "price": 52054.0,
-        "basis": "EMA20"
-       }
-      ]
-     },
-     "n_bars": 721,
-     "atr": 2276.57,
-     "atr_pct": 5.06
-    },
-    "1d": {
-     "close": 44948.2,
-     "bar_time_utc": "2026-12-05T00:00:00+00:00",
-     "score": {
-      "srsi": {
-       "k": 2.1,
-       "d": 31.4,
-       "score": 8.8,
-       "max": 25
-      },
-      "macd": {
-       "dif": -5491.51,
-       "dea": -4497.42,
-       "hist": -994.1,
-       "score": 2.5,
-       "max": 25
-      },
-      "mfi": {
-       "value": 22.6,
-       "score": 10.0,
-       "max": 20
-      },
-      "volume": {
-       "ratio_vs_ma20": 1.07,
-       "score": 7.2,
-       "max": 15
-      },
-      "supertrend": {
-       "direction": "空",
-       "line": 56666.12,
-       "score": 0.0,
-       "max": 15
-      },
-      "adx": {
-       "value": 51.8,
-       "plus_di": 7.4,
-       "minus_di": 45.4,
-       "trend_strength": "强趋势"
-      },
-      "total": 28.5,
-      "signal": "离场信号"
-     },
-     "levels": {
-      "supports": [
-       {
-        "price": 40000.0,
-        "basis": "整数关口"
-       },
-       {
-        "price": 30000.0,
-        "basis": "整数关口"
-       }
-      ],
-      "resistances": [
-       {
-        "price": 50000.0,
-        "basis": "整数关口"
-       },
-       {
-        "price": 55100.0,
-        "basis": "前低"
+        "price": 57176.0,
+        "basis": "EMA20+前低"
        },
        {
         "price": 61926.0,
@@ -146,11 +150,11 @@
       ]
      },
      "n_bars": 721,
-     "change_5d_pct": -24.51,
-     "change_30d_pct": -40.84
+     "change_5d_pct": -26.99,
+     "change_30d_pct": -42.51
     },
     "1w": {
-     "close": 44928.7,
+     "close": 43541.5,
      "bar_time_utc": "2026-12-03T00:00:00+00:00",
      "score": {
       "srsi": {
@@ -160,32 +164,32 @@
        "max": 25
       },
       "macd": {
-       "dif": -3924.14,
-       "dea": -746.64,
-       "hist": -3177.51,
+       "dif": -4034.8,
+       "dea": -768.77,
+       "hist": -3266.03,
        "score": 2.5,
        "max": 25
       },
       "mfi": {
-       "value": 31.7,
+       "value": 30.5,
        "score": 7.0,
        "max": 20
       },
       "volume": {
-       "ratio_vs_ma20": 2.5,
+       "ratio_vs_ma20": 3.27,
        "score": 0.0,
        "max": 15
       },
       "supertrend": {
        "direction": "空",
-       "line": 73934.69,
+       "line": 73575.21,
        "score": 0.0,
        "max": 15
       },
       "adx": {
-       "value": 27.2,
-       "plus_di": 12.9,
-       "minus_di": 42.4,
+       "value": 27.3,
+       "plus_di": 12.6,
+       "minus_di": 43.4,
        "trend_strength": "强趋势"
       },
       "total": 18.3,
@@ -218,12 +222,12 @@
       ]
      },
      "n_bars": 688,
-     "ma200w": 68829.0,
-     "price_over_ma200w": 0.653,
-     "ema20w": 69919.29
+     "ma200w": 68822.0,
+     "price_over_ma200w": 0.633,
+     "ema20w": 69787.18
     },
     "1M": {
-     "close": 44948.2,
+     "close": 43541.5,
      "bar_time_utc": "2026-12-01T00:00:00+00:00",
      "score": {
       "srsi": {
@@ -233,35 +237,35 @@
        "max": 25
       },
       "macd": {
-       "dif": -8892.67,
-       "dea": -6149.96,
-       "hist": -2742.71,
+       "dif": -9004.89,
+       "dea": -6172.41,
+       "hist": -2832.48,
        "score": 2.5,
        "max": 25
       },
       "mfi": {
-       "value": 33.6,
+       "value": 33.2,
        "score": 10.0,
        "max": 20
       },
       "volume": {
-       "ratio_vs_ma20": 0.97,
-       "score": 7.9,
+       "ratio_vs_ma20": 1.26,
+       "score": 5.9,
        "max": 15
       },
       "supertrend": {
        "direction": "空",
-       "line": 102293.57,
+       "line": 101934.09,
        "score": 0.0,
        "max": 15
       },
       "adx": {
        "value": 39.8,
-       "plus_di": 12.8,
-       "minus_di": 26.7,
+       "plus_di": 12.7,
+       "minus_di": 27.3,
        "trend_strength": "强趋势"
       },
-      "total": 29.2,
+      "total": 27.2,
       "signal": "离场信号"
      },
      "levels": {
@@ -301,100 +305,100 @@
    },
    "key_pivots": {
     "flip_long": {
-     "price": 68829.0,
+     "price": 68822.0,
      "basis": "200 周均线",
-     "distance_pct": 53.13
+     "distance_pct": 58.06
     }
    },
    "geometry": {
-    "entry_ref": 44948.0,
+    "entry_ref": 43542.0,
     "entry_basis": "参考入场 = 当前价（本工具不判断入场时机，仅提供几何口径）",
     "stops": [
      {
       "name": "结构止损",
-      "price": 39840.0,
-      "level": 40000.0,
-      "basis": "整数关口 下方 0.4%",
-      "distance_pct": -11.36
+      "price": 40540.0,
+      "level": 40703.0,
+      "basis": "前低 下方 0.4%",
+      "distance_pct": -6.89
      },
      {
       "name": "最终止损",
-      "price": 29880.0,
-      "level": 30000.0,
+      "price": 39840.0,
+      "level": 40000.0,
       "basis": "整数关口 下方 0.4%",
-      "distance_pct": -33.52
+      "distance_pct": -8.5
      }
     ],
     "targets": [
      {
       "name": "TP1",
-      "price": 50000.0,
-      "basis": "整数关口",
-      "distance_pct": 11.24,
+      "price": 48091.0,
+      "basis": "EMA20",
+      "distance_pct": 10.45,
       "plan": "减 1/3"
      },
      {
       "name": "TP2",
-      "price": 50732.0,
-      "basis": "前低",
-      "distance_pct": 12.87,
+      "price": 50000.0,
+      "basis": "整数关口",
+      "distance_pct": 14.83,
       "plan": "减 1/3"
      },
      {
       "name": "TP3",
-      "price": 52054.0,
-      "basis": "EMA20",
-      "distance_pct": 15.81,
+      "price": 57332.0,
+      "basis": "前低+EMA100",
+      "distance_pct": 31.67,
       "plan": "剩余转移动止盈"
      }
     ],
     "rr": {
-     "TP1": 0.99,
-     "TP2": 1.13,
-     "TP3": 1.39,
-     "TP1（最终止损口径）": 0.34
+     "TP1": 1.52,
+     "TP2": 2.15,
+     "TP3": 4.59,
+     "TP1（最终止损口径）": 1.23
     },
     "notes": [],
-    "rr_basis": "口径：入场 44948.0 / 结构止损 39840.0 （风险 11.36%）/ 目标见 TP 各档"
+    "rr_basis": "口径：入场 43542.0 / 结构止损 40540.0 （风险 6.89%）/ 目标见 TP 各档"
    },
    "spot": {
-    "price": 45118,
-    "change_24h_pct": -12.22,
+    "price": 43640,
+    "change_24h_pct": -3.09,
     "source": "CoinGecko"
    },
-   "price": 45118,
-   "change_5d_pct": -24.51,
+   "price": 43640,
+   "change_5d_pct": -26.99,
    "playbook": {
     "layer": "mechanical",
     "disclaimer": "本方案由确定性规则从已有指标派生，不含主观判断，非投资建议。",
     "notes": [],
     "confidence": {
      "level": "低",
-     "score": 10.9,
-     "basis": "4H 评分 33.9；行情性质 -15；强趋势但 SuperTrend 空 -8"
+     "score": 24.9,
+     "basis": "4H 评分 47.9；行情性质 -15；强趋势但 SuperTrend 空 -8"
     },
     "position": {
      "pct": 3.0,
-     "basis": "信心「低」基准 6.0% × 波动调节 0.50（4H ATR 5.06% vs 基准 2.0%）"
+     "basis": "信心「低」基准 6.0% × 波动调节 0.50（4H ATR 5.26% vs 基准 2.0%）"
     },
-    "atr_pct": 5.06,
+    "atr_pct": 5.26,
     "entry_zones": [
      {
       "name": "第一档（现价区）",
-      "low": 43810.0,
-      "high": 44948.0,
+      "low": 42396.0,
+      "high": 43542.0,
       "note": "右侧参与"
      },
      {
       "name": "第二档（第一支撑区）",
-      "low": 39317.0,
-      "high": 40683.0,
-      "note": "理想加仓位（整数关口）"
+      "low": 40015.0,
+      "high": 41391.0,
+      "note": "理想加仓位（前低）"
      },
      {
       "name": "第三档（次级支撑区）",
-      "low": 29317.0,
-      "high": 30683.0,
+      "low": 39312.0,
+      "high": 40015.0,
       "note": "深跌承接位（整数关口）"
      }
     ],
@@ -403,26 +407,26 @@
      "items": [
       {
        "condition": "4H 加权评分 ≥ 70（做多信号）",
-       "gap": "还差 36.1 分"
+       "gap": "还差 22.1 分"
       },
       {
        "condition": "4H SuperTrend 翻多",
-       "gap": "需 4H 收盘站上 $52,142"
+       "gap": "需 4H 收盘站上 $50,277"
       },
       {
-       "condition": "放量站上第一阻力 $50,000（整数关口）",
-       "gap": "还需上涨 11.24%"
+       "condition": "放量站上第一阻力 $48,091（EMA20）",
+       "gap": "还需上涨 10.45%"
       }
      ]
     },
     "invalidation": {
-     "price": 29880.0,
+     "price": 39840.0,
      "basis": "最终止损（整数关口 下方 0.4%）"
     },
     "structural_anchor": {
      "name": "周线 200 周均线",
-     "price": 68829.0,
-     "ratio": 0.653
+     "price": 68822.0,
+     "ratio": 0.633
     },
     "signal_context": "4H 机械信号：观望（≥70 做多 / ≤30 离场）"
    }
@@ -430,59 +434,67 @@
   "ETH": {
    "frames": {
     "4h": {
-     "close": 1411.45,
-     "bar_time_utc": "2026-12-05T04:00:00+00:00",
+     "close": 1385.19,
+     "bar_time_utc": "2026-12-06T04:00:00+00:00",
      "score": {
       "srsi": {
-       "k": 10.7,
-       "d": 24.1,
-       "score": 8.8,
+       "k": 55.7,
+       "d": 35.7,
+       "score": 21.2,
        "max": 25
       },
       "macd": {
-       "dif": -58.01,
-       "dea": -37.18,
-       "hist": -20.84,
-       "score": 2.5,
+       "dif": -77.63,
+       "dea": -68.13,
+       "hist": -9.5,
+       "score": 7.5,
        "max": 25
       },
       "mfi": {
-       "value": 34.6,
-       "score": 10.0,
+       "value": 33.5,
+       "score": 7.0,
        "max": 20
       },
       "volume": {
-       "ratio_vs_ma20": 0.51,
-       "score": 4.3,
+       "ratio_vs_ma20": 0.59,
+       "score": 10.4,
        "max": 15
       },
       "supertrend": {
        "direction": "空",
-       "line": 1602.98,
+       "line": 1529.97,
        "score": 0.0,
        "max": 15
       },
       "adx": {
-       "value": 31.9,
-       "plus_di": 8.6,
-       "minus_di": 38.2,
+       "value": 43.4,
+       "plus_di": 11.1,
+       "minus_di": 34.7,
        "trend_strength": "强趋势"
       },
-      "total": 25.6,
-      "signal": "离场信号"
+      "total": 46.1,
+      "signal": "观望"
      },
      "levels": {
       "supports": [
        {
-        "price": 1000.0,
-        "basis": "整数关口"
+        "price": 1317.0,
+        "basis": "前低"
        },
        {
-        "price": 500.0,
+        "price": 1240.0,
+        "basis": "前低"
+       },
+       {
+        "price": 1000.0,
         "basis": "整数关口"
        }
       ],
       "resistances": [
+       {
+        "price": 1460.0,
+        "basis": "EMA20"
+       },
        {
         "price": 1475.0,
         "basis": "前低"
@@ -490,57 +502,53 @@
        {
         "price": 1605.0,
         "basis": "前低"
-       },
-       {
-        "price": 1616.0,
-        "basis": "前低+EMA50"
        }
       ]
      },
      "n_bars": 721,
-     "atr": 61.47,
-     "atr_pct": 4.35
+     "atr": 65.21,
+     "atr_pct": 4.71
     },
     "1d": {
-     "close": 1411.45,
-     "bar_time_utc": "2026-12-05T00:00:00+00:00",
+     "close": 1385.19,
+     "bar_time_utc": "2026-12-06T00:00:00+00:00",
      "score": {
       "srsi": {
-       "k": 22.2,
-       "d": 52.2,
-       "score": 3.8,
+       "k": 17.1,
+       "d": 30.1,
+       "score": 8.8,
        "max": 25
       },
       "macd": {
-       "dif": -141.81,
-       "dea": -136.73,
-       "hist": -5.07,
+       "dif": -153.88,
+       "dea": -141.23,
+       "hist": -12.65,
        "score": 2.5,
        "max": 25
       },
       "mfi": {
-       "value": 27.6,
+       "value": 25.1,
        "score": 10.0,
        "max": 20
       },
       "volume": {
-       "ratio_vs_ma20": 0.6,
-       "score": 10.3,
+       "ratio_vs_ma20": 0.7,
+       "score": 5.4,
        "max": 15
       },
       "supertrend": {
        "direction": "空",
-       "line": 1740.84,
+       "line": 1717.69,
        "score": 0.0,
        "max": 15
       },
       "adx": {
-       "value": 46.7,
-       "plus_di": 8.7,
-       "minus_di": 36.9,
+       "value": 48.3,
+       "plus_di": 7.7,
+       "minus_di": 37.1,
        "trend_strength": "强趋势"
       },
-      "total": 26.6,
+      "total": 26.7,
       "signal": "离场信号"
      },
      "levels": {
@@ -570,11 +578,11 @@
       ]
      },
      "n_bars": 721,
-     "change_5d_pct": -15.15,
-     "change_30d_pct": -36.85
+     "change_5d_pct": -16.63,
+     "change_30d_pct": -38.03
     },
     "1w": {
-     "close": 1411.02,
+     "close": 1385.19,
      "bar_time_utc": "2026-12-03T00:00:00+00:00",
      "score": {
       "srsi": {
@@ -584,43 +592,39 @@
        "max": 25
       },
       "macd": {
-       "dif": -140.88,
-       "dea": -39.4,
-       "hist": -101.48,
+       "dif": -142.94,
+       "dea": -39.82,
+       "hist": -103.12,
        "score": 2.5,
        "max": 25
       },
       "mfi": {
-       "value": 35.1,
+       "value": 34.2,
        "score": 7.0,
        "max": 20
       },
       "volume": {
-       "ratio_vs_ma20": 1.51,
-       "score": 4.2,
+       "ratio_vs_ma20": 2.12,
+       "score": 0.1,
        "max": 15
       },
       "supertrend": {
        "direction": "空",
-       "line": 2295.79,
+       "line": 2280.33,
        "score": 0.0,
        "max": 15
       },
       "adx": {
-       "value": 24.5,
-       "plus_di": 12.4,
-       "minus_di": 34.8,
+       "value": 24.7,
+       "plus_di": 12.1,
+       "minus_di": 36.1,
        "trend_strength": "有趋势"
       },
-      "total": 22.5,
+      "total": 18.4,
       "signal": "离场信号"
      },
      "levels": {
       "supports": [
-       {
-        "price": 1384.0,
-        "basis": "前低"
-       },
        {
         "price": 1000.0,
         "basis": "整数关口"
@@ -647,34 +651,34 @@
      },
      "n_bars": 592,
      "ma200w": 2566.0,
-     "price_over_ma200w": 0.55,
-     "ema20w": 2077.83
+     "price_over_ma200w": 0.54,
+     "ema20w": 2075.37
     },
     "1M": {
-     "close": 1411.02,
+     "close": 1385.19,
      "bar_time_utc": "2026-12-01T00:00:00+00:00",
      "score": {
       "srsi": {
-       "k": 29.1,
-       "d": 36.8,
+       "k": 28.7,
+       "d": 36.6,
        "score": 3.8,
        "max": 25
       },
       "macd": {
-       "dif": -343.67,
-       "dea": -267.37,
-       "hist": -76.3,
+       "dif": -345.73,
+       "dea": -267.78,
+       "hist": -77.95,
        "score": 2.5,
        "max": 25
       },
       "mfi": {
-       "value": 34.9,
+       "value": 34.6,
        "score": 10.0,
        "max": 20
       },
       "volume": {
-       "ratio_vs_ma20": 0.45,
-       "score": 11.4,
+       "ratio_vs_ma20": 0.61,
+       "score": 10.3,
        "max": 15
       },
       "supertrend": {
@@ -684,20 +688,16 @@
        "max": 15
       },
       "adx": {
-       "value": 36.6,
-       "plus_di": 13.7,
-       "minus_di": 23.0,
+       "value": 36.7,
+       "plus_di": 13.6,
+       "minus_di": 23.5,
        "trend_strength": "强趋势"
       },
-      "total": 42.7,
+      "total": 41.6,
       "signal": "观望"
      },
      "levels": {
       "supports": [
-       {
-        "price": 1384.0,
-        "basis": "前低"
-       },
        {
         "price": 1000.0,
         "basis": "整数关口"
@@ -733,101 +733,101 @@
    },
    "key_pivots": {
     "flip_long": {
-     "price": 2078.0,
+     "price": 2075.0,
      "basis": "20 周 EMA",
-     "distance_pct": 47.21
+     "distance_pct": 49.83
     }
    },
    "geometry": {
-    "entry_ref": 1411.0,
+    "entry_ref": 1385.0,
     "entry_basis": "参考入场 = 当前价（本工具不判断入场时机，仅提供几何口径）",
     "stops": [
      {
       "name": "结构止损",
-      "price": 996.0,
-      "level": 1000.0,
-      "basis": "整数关口 下方 0.4%",
-      "distance_pct": -29.43
+      "price": 1312.0,
+      "level": 1317.0,
+      "basis": "前低 下方 0.4%",
+      "distance_pct": -5.3
      },
      {
       "name": "最终止损",
-      "price": 498.0,
-      "level": 500.0,
-      "basis": "整数关口 下方 0.4%",
-      "distance_pct": -64.72
+      "price": 1235.0,
+      "level": 1240.0,
+      "basis": "前低 下方 0.4%",
+      "distance_pct": -10.84
      }
     ],
     "targets": [
      {
       "name": "TP1",
-      "price": 1475.0,
-      "basis": "前低",
-      "distance_pct": 4.5,
+      "price": 1460.0,
+      "basis": "EMA20",
+      "distance_pct": 5.4,
       "plan": "减 1/3"
      },
      {
       "name": "TP2",
-      "price": 1605.0,
+      "price": 1475.0,
       "basis": "前低",
-      "distance_pct": 13.71,
+      "distance_pct": 6.48,
       "plan": "减 1/3"
      },
      {
       "name": "TP3",
-      "price": 1616.0,
-      "basis": "前低+EMA50",
-      "distance_pct": 14.49,
+      "price": 1605.0,
+      "basis": "前低",
+      "distance_pct": 15.87,
       "plan": "剩余转移动止盈"
      }
     ],
     "rr": {
-     "TP1": 0.15,
-     "TP2": 0.47,
-     "TP3": 0.49,
-     "TP1（最终止损口径）": 0.07
+     "TP1": 1.02,
+     "TP2": 1.23,
+     "TP3": 3.0,
+     "TP1（最终止损口径）": 0.5
     },
     "notes": [],
-    "rr_basis": "口径：入场 1411.0 / 结构止损 996.0 （风险 29.43%）/ 目标见 TP 各档"
+    "rr_basis": "口径：入场 1385.0 / 结构止损 1312.0 （风险 5.28%）/ 目标见 TP 各档"
    },
    "spot": {
-    "price": 1415.66,
-    "change_24h_pct": -9.18,
+    "price": 1389.28,
+    "change_24h_pct": -1.47,
     "source": "CoinGecko"
    },
-   "price": 1415.66,
-   "change_5d_pct": -15.15,
+   "price": 1389.28,
+   "change_5d_pct": -16.63,
    "playbook": {
     "layer": "mechanical",
     "disclaimer": "本方案由确定性规则从已有指标派生，不含主观判断，非投资建议。",
     "notes": [],
     "confidence": {
      "level": "低",
-     "score": 2.6,
-     "basis": "4H 评分 25.6；行情性质 -15；强趋势但 SuperTrend 空 -8"
+     "score": 23.1,
+     "basis": "4H 评分 46.1；行情性质 -15；强趋势但 SuperTrend 空 -8"
     },
     "position": {
      "pct": 3.0,
-     "basis": "信心「低」基准 6.0% × 波动调节 0.50（4H ATR 4.35% vs 基准 2.0%）"
+     "basis": "信心「低」基准 6.0% × 波动调节 0.50（4H ATR 4.71% vs 基准 2.0%）"
     },
-    "atr_pct": 4.35,
+    "atr_pct": 4.71,
     "entry_zones": [
      {
       "name": "第一档（现价区）",
-      "low": 1380.0,
-      "high": 1411.0,
+      "low": 1352.0,
+      "high": 1385.0,
       "note": "右侧参与"
      },
      {
       "name": "第二档（第一支撑区）",
-      "low": 981.56,
-      "high": 1018.0,
-      "note": "理想加仓位（整数关口）"
+      "low": 1297.0,
+      "high": 1337.0,
+      "note": "理想加仓位（前低）"
      },
      {
       "name": "第三档（次级支撑区）",
-      "low": 481.56,
-      "high": 518.44,
-      "note": "深跌承接位（整数关口）"
+      "low": 1220.0,
+      "high": 1260.0,
+      "note": "深跌承接位（前低）"
      }
     ],
     "add_conditions": {
@@ -835,71 +835,75 @@
      "items": [
       {
        "condition": "4H 加权评分 ≥ 70（做多信号）",
-       "gap": "还差 44.4 分"
+       "gap": "还差 23.9 分"
       },
       {
        "condition": "4H SuperTrend 翻多",
-       "gap": "需 4H 收盘站上 $1,603"
+       "gap": "需 4H 收盘站上 $1,530"
       },
       {
-       "condition": "放量站上第一阻力 $1,475（前低）",
-       "gap": "还需上涨 4.5%"
+       "condition": "放量站上第一阻力 $1,460（EMA20）",
+       "gap": "还需上涨 5.4%"
       }
      ]
     },
     "invalidation": {
-     "price": 498.0,
-     "basis": "最终止损（整数关口 下方 0.4%）"
+     "price": 1235.0,
+     "basis": "最终止损（前低 下方 0.4%）"
     },
-    "signal_context": "4H 机械信号：离场信号（≥70 做多 / ≤30 离场）"
+    "signal_context": "4H 机械信号：观望（≥70 做多 / ≤30 离场）"
    }
   },
   "SOL": {
    "frames": {
     "4h": {
-     "close": 57.67,
-     "bar_time_utc": "2026-12-05T04:00:00+00:00",
+     "close": 58.55,
+     "bar_time_utc": "2026-12-06T04:00:00+00:00",
      "score": {
       "srsi": {
-       "k": 8.0,
-       "d": 11.6,
-       "score": 12.5,
+       "k": 64.8,
+       "d": 47.5,
+       "score": 21.2,
        "max": 25
       },
       "macd": {
-       "dif": -3.32,
-       "dea": -2.08,
-       "hist": -1.24,
+       "dif": -3.55,
+       "dea": -3.35,
+       "hist": -0.2,
        "score": 7.5,
        "max": 25
       },
       "mfi": {
-       "value": 29.8,
-       "score": 10.0,
+       "value": 30.9,
+       "score": 7.0,
        "max": 20
       },
       "volume": {
-       "ratio_vs_ma20": 0.7,
-       "score": 5.4,
+       "ratio_vs_ma20": 0.42,
+       "score": 11.5,
        "max": 15
       },
       "supertrend": {
        "direction": "空",
-       "line": 65.9,
+       "line": 64.23,
        "score": 0.0,
        "max": 15
       },
       "adx": {
-       "value": 40.3,
-       "plus_di": 6.7,
-       "minus_di": 43.4,
+       "value": 48.7,
+       "plus_di": 11.5,
+       "minus_di": 34.3,
        "trend_strength": "强趋势"
       },
-      "total": 35.4,
+      "total": 47.2,
       "signal": "观望"
      },
      "levels": {
       "supports": [
+       {
+        "price": 53.0,
+        "basis": "前低"
+       },
        {
         "price": 50.0,
         "basis": "整数关口"
@@ -915,59 +919,59 @@
         "basis": "整数关口"
        },
        {
-        "price": 62.35,
-        "basis": "前低"
+        "price": 61.56,
+        "basis": "EMA20"
        },
        {
-        "price": 68.54,
-        "basis": "EMA50+前低"
+        "price": 65.89,
+        "basis": "前低+EMA50"
        }
       ]
      },
      "n_bars": 721,
-     "atr": 2.82,
-     "atr_pct": 4.89
+     "atr": 2.75,
+     "atr_pct": 4.69
     },
     "1d": {
-     "close": 57.67,
-     "bar_time_utc": "2026-12-05T00:00:00+00:00",
+     "close": 58.55,
+     "bar_time_utc": "2026-12-06T00:00:00+00:00",
      "score": {
       "srsi": {
-       "k": 19.5,
-       "d": 47.1,
+       "k": 9.6,
+       "d": 24.3,
        "score": 8.8,
        "max": 25
       },
       "macd": {
-       "dif": -5.66,
-       "dea": -5.3,
-       "hist": -0.35,
+       "dif": -6.02,
+       "dea": -5.46,
+       "hist": -0.56,
        "score": 2.5,
        "max": 25
       },
       "mfi": {
-       "value": 33.2,
+       "value": 30.0,
        "score": 10.0,
        "max": 20
       },
       "volume": {
-       "ratio_vs_ma20": 0.89,
-       "score": 6.6,
+       "ratio_vs_ma20": 0.76,
+       "score": 5.7,
        "max": 15
       },
       "supertrend": {
        "direction": "空",
-       "line": 72.64,
+       "line": 72.31,
        "score": 0.0,
        "max": 15
       },
       "adx": {
-       "value": 42.0,
-       "plus_di": 10.1,
-       "minus_di": 38.3,
+       "value": 42.6,
+       "plus_di": 11.8,
+       "minus_di": 35.8,
        "trend_strength": "强趋势"
       },
-      "total": 27.9,
+      "total": 27.0,
       "signal": "离场信号"
      },
      "levels": {
@@ -987,21 +991,21 @@
         "basis": "整数关口"
        },
        {
-        "price": 64.79,
-        "basis": "前低"
+        "price": 69.64,
+        "basis": "前低+EMA20+整数关口"
        },
        {
-        "price": 70.38,
-        "basis": "整数关口+EMA20"
+        "price": 74.06,
+        "basis": "前高+前低"
        }
       ]
      },
      "n_bars": 721,
-     "change_5d_pct": -20.43,
-     "change_30d_pct": -35.36
+     "change_5d_pct": -19.13,
+     "change_30d_pct": -34.96
     },
     "1w": {
-     "close": 57.67,
+     "close": 58.55,
      "bar_time_utc": "2026-12-03T00:00:00+00:00",
      "score": {
       "srsi": {
@@ -1011,20 +1015,20 @@
        "max": 25
       },
       "macd": {
-       "dif": -5.95,
-       "dea": -1.65,
-       "hist": -4.29,
+       "dif": -5.88,
+       "dea": -1.64,
+       "hist": -4.24,
        "score": 2.5,
        "max": 25
       },
       "mfi": {
-       "value": 29.5,
+       "value": 28.7,
        "score": 7.0,
        "max": 20
       },
       "volume": {
-       "ratio_vs_ma20": 1.34,
-       "score": 5.3,
+       "ratio_vs_ma20": 1.94,
+       "score": 1.3,
        "max": 15
       },
       "supertrend": {
@@ -1039,7 +1043,7 @@
        "minus_di": 36.4,
        "trend_strength": "强趋势"
       },
-      "total": 23.6,
+      "total": 19.6,
       "signal": "离场信号"
      },
      "levels": {
@@ -1070,11 +1074,11 @@
      },
      "n_bars": 286,
      "ma200w": 114.0,
-     "price_over_ma200w": 0.504,
-     "ema20w": 86.78
+     "price_over_ma200w": 0.512,
+     "ema20w": 86.87
     },
     "1M": {
-     "close": 57.67,
+     "close": 58.55,
      "bar_time_utc": "2026-12-01T00:00:00+00:00",
      "score": {
       "srsi": {
@@ -1084,20 +1088,20 @@
        "max": 25
       },
       "macd": {
-       "dif": -25.87,
-       "dea": -23.35,
-       "hist": -2.52,
+       "dif": -25.8,
+       "dea": -23.34,
+       "hist": -2.47,
        "score": 2.5,
        "max": 25
       },
       "mfi": {
-       "value": 34.9,
+       "value": 34.6,
        "score": 10.0,
        "max": 20
       },
       "volume": {
-       "ratio_vs_ma20": 0.39,
-       "score": 11.8,
+       "ratio_vs_ma20": 0.55,
+       "score": 10.7,
        "max": 15
       },
       "supertrend": {
@@ -1112,7 +1116,7 @@
        "minus_di": 21.6,
        "trend_strength": "强趋势"
       },
-      "total": 48.1,
+      "total": 47.0,
       "signal": "观望"
      },
      "levels": {
@@ -1152,28 +1156,28 @@
    },
    "key_pivots": {
     "flip_long": {
-     "price": 86.78,
+     "price": 86.87,
      "basis": "20 周 EMA",
-     "distance_pct": 50.48
+     "distance_pct": 48.37
     }
    },
    "geometry": {
-    "entry_ref": 57.67,
+    "entry_ref": 58.55,
     "entry_basis": "参考入场 = 当前价（本工具不判断入场时机，仅提供几何口径）",
     "stops": [
      {
       "name": "结构止损",
-      "price": 49.8,
-      "level": 50.0,
-      "basis": "整数关口 下方 0.4%",
-      "distance_pct": -13.65
+      "price": 52.79,
+      "level": 53.0,
+      "basis": "前低 下方 0.4%",
+      "distance_pct": -9.84
      },
      {
       "name": "最终止损",
-      "price": 39.84,
-      "level": 40.0,
+      "price": 49.8,
+      "level": 50.0,
       "basis": "整数关口 下方 0.4%",
-      "distance_pct": -30.92
+      "distance_pct": -14.94
      }
     ],
     "targets": [
@@ -1181,71 +1185,71 @@
       "name": "TP1",
       "price": 60.0,
       "basis": "整数关口",
-      "distance_pct": 4.04,
+      "distance_pct": 2.48,
       "plan": "减 1/3"
      },
      {
       "name": "TP2",
-      "price": 62.35,
-      "basis": "前低",
-      "distance_pct": 8.12,
+      "price": 61.56,
+      "basis": "EMA20",
+      "distance_pct": 5.14,
       "plan": "减 1/3"
      },
      {
       "name": "TP3",
-      "price": 68.54,
-      "basis": "EMA50+前低",
-      "distance_pct": 18.85,
+      "price": 65.89,
+      "basis": "前低+EMA50",
+      "distance_pct": 12.54,
       "plan": "剩余转移动止盈"
      }
     ],
     "rr": {
-     "TP1": 0.3,
-     "TP2": 0.59,
-     "TP3": 1.38,
-     "TP1（最终止损口径）": 0.13
+     "TP1": 0.25,
+     "TP2": 0.52,
+     "TP3": 1.27,
+     "TP1（最终止损口径）": 0.17
     },
     "notes": [],
-    "rr_basis": "口径：入场 57.67 / 结构止损 49.8 （风险 13.65%）/ 目标见 TP 各档"
+    "rr_basis": "口径：入场 58.55 / 结构止损 52.79 （风险 9.84%）/ 目标见 TP 各档"
    },
    "spot": {
-    "price": 57.83,
-    "change_24h_pct": -14.46,
+    "price": 58.68,
+    "change_24h_pct": 1.51,
     "source": "CoinGecko"
    },
-   "price": 57.83,
-   "change_5d_pct": -20.43,
+   "price": 58.68,
+   "change_5d_pct": -19.13,
    "playbook": {
     "layer": "mechanical",
     "disclaimer": "本方案由确定性规则从已有指标派生，不含主观判断，非投资建议。",
     "notes": [],
     "confidence": {
      "level": "低",
-     "score": 12.4,
-     "basis": "4H 评分 35.4；行情性质 -15；强趋势但 SuperTrend 空 -8"
+     "score": 24.2,
+     "basis": "4H 评分 47.2；行情性质 -15；强趋势但 SuperTrend 空 -8"
     },
     "position": {
      "pct": 3.0,
-     "basis": "信心「低」基准 6.0% × 波动调节 0.50（4H ATR 4.89% vs 基准 2.0%）"
+     "basis": "信心「低」基准 6.0% × 波动调节 0.50（4H ATR 4.69% vs 基准 2.0%）"
     },
-    "atr_pct": 4.89,
+    "atr_pct": 4.69,
     "entry_zones": [
      {
       "name": "第一档（现价区）",
-      "low": 56.26,
-      "high": 57.67,
+      "low": 57.17,
+      "high": 58.55,
       "note": "右侧参与"
      },
      {
       "name": "第二档（第一支撑区）",
-      "low": 49.15,
-      "high": 50.85,
-      "note": "理想加仓位（整数关口）"
+      "low": 52.17,
+      "high": 53.83,
+      "note": "理想加仓位（前低）"
      },
      {
       "name": "第三档（次级支撑区）",
-      "low": 39.15,
-      "high": 40.85,
+      "low": 49.17,
+      "high": 50.83,
       "note": "深跌承接位（整数关口）"
      }
     ],
@@ -1254,20 +1258,20 @@
      "items": [
       {
        "condition": "4H 加权评分 ≥ 70（做多信号）",
-       "gap": "还差 34.6 分"
+       "gap": "还差 22.8 分"
       },
       {
        "condition": "4H SuperTrend 翻多",
-       "gap": "需 4H 收盘站上 $65.90"
+       "gap": "需 4H 收盘站上 $64.23"
       },
       {
        "condition": "放量站上第一阻力 $60.00（整数关口）",
-       "gap": "还需上涨 4.04%"
+       "gap": "还需上涨 2.48%"
       }
      ]
     },
     "invalidation": {
-     "price": 39.84,
+     "price": 49.8,
      "basis": "最终止损（整数关口 下方 0.4%）"
     },
     "signal_context": "4H 机械信号：观望（≥70 做多 / ≤30 离场）"
@@ -1276,9 +1280,13 @@
  },
  "macro": {
   "fear_greed": {
-   "value": 9,
+   "value": 8,
    "label": "Extreme Fear",
    "history": [
+    {
+     "value": 8,
+     "ts": 1796515200
+    },
     {
      "value": 9,
      "ts": 1796428800
@@ -1306,10 +1314,6 @@
     {
      "value": 11,
      "ts": 1795910400
-    },
-    {
-     "value": 10,
-     "ts": 1795824000
     }
    ]
   },
@@ -1337,35 +1341,35 @@
    "key": "decouple_down",
    "confidence": "规则判定（阈值：BTC±3%/SPX±1%，5日）",
    "etf_note": null,
-   "btc_5d_pct": -24.51,
+   "btc_5d_pct": -26.99,
    "spx_5d_pct": -0.01
   }
  },
  "btc_cycle": {
   "power_law": {
-   "days_since_genesis": 6545,
-   "support": 82918.0,
-   "center": 207295.0,
-   "top": 829180.0,
-   "position_pct": -26.4,
+   "days_since_genesis": 6546,
+   "support": 82992.0,
+   "center": 207480.0,
+   "top": 829919.0,
+   "position_pct": -27.9,
    "note": "幂律系数为公开近似拟合，仅供周期定位参考"
   },
-  "ma200w": 68829.0,
-  "price_over_ma200w": 0.653,
+  "ma200w": 68822.0,
+  "price_over_ma200w": 0.633,
   "mvrv": {
-   "value": 0.868,
-   "date": "2026-12-04",
+   "value": 0.827,
+   "date": "2026-12-05",
    "zone": "历史底部区(<1)",
-   "history_days": 5984,
-   "percentile": 7.4,
+   "history_days": 5985,
+   "percentile": 5.0,
    "zscore_note": "社区版无市值/实现市值序列权限"
   },
   "cbbi": {
-   "value": 20.7,
-   "date": "2026-12-04",
+   "value": 18.4,
+   "date": "2026-12-05",
    "zone": "偏冷(15-30)",
-   "value_30d_ago": 53.2,
-   "change_30d": -32.5
+   "value_30d_ago": 51.8,
+   "change_30d": -33.4
   }
  },
  "missing": [
@@ -1373,120 +1377,120 @@
  ],
  "disclaimer": "本报告由开源脚本全自动生成，仅为量化指标快照，不含任何主观判断，不构成投资建议。数字资产风险极高，可能损失全部本金。下单前请以交易所实时行情二次确认。",
  "triggers": [
-  "BTC 4H 加权评分 33.9 → 观望",
-  "ETH 4H 加权评分 25.6 → 离场信号",
-  "SOL 4H 加权评分 35.4 → 观望",
-  "BTC / 200周均线 = 0.653（⚠️ 低于200周均线）",
-  "恐惧贪婪指数 9（Extreme Fear）"
+  "BTC 4H 加权评分 47.9 → 观望",
+  "ETH 4H 加权评分 46.1 → 观望",
+  "SOL 4H 加权评分 47.2 → 观望",
+  "BTC / 200周均线 = 0.633（⚠️ 低于200周均线）",
+  "恐惧贪婪指数 8（Extreme Fear）"
  ],
  "trigger_conditions": {
   "offense": [
    {
     "condition": "BTC 4H 加权评分 ≥ 70（做多信号）",
     "met": false,
-    "current": "当前 33.9/100",
-    "gap": "还差 36.1 分"
+    "current": "当前 47.9/100",
+    "gap": "还差 22.1 分"
    },
    {
     "condition": "BTC 4H SuperTrend 翻多",
     "met": false,
-    "current": "当前为空，趋势线 $52,142",
-    "gap": "需 4H 收盘站上 $52,142"
+    "current": "当前为空，趋势线 $50,277",
+    "gap": "需 4H 收盘站上 $50,277"
    },
    {
-    "condition": "BTC 4H 放量站上第一阻力 $50,000（整数关口）",
+    "condition": "BTC 4H 放量站上第一阻力 $48,091（EMA20）",
     "met": false,
-    "current": "参考价 $44,948",
-    "gap": "还需上涨 11.24%"
+    "current": "参考价 $43,542",
+    "gap": "还需上涨 10.45%"
    },
    {
     "condition": "CBBI < 15（周期底部区）",
     "met": false,
-    "current": "当前 20.7（偏冷(15-30)）",
-    "gap": "需再降 5.7 点"
+    "current": "当前 18.4（偏冷(15-30)）",
+    "gap": "需再降 3.4 点"
    },
    {
     "condition": "MVRV < 1（历史底部区）",
     "met": true,
-    "current": "当前 0.868，历史分位 7.4%",
+    "current": "当前 0.827，历史分位 5.0%",
     "gap": null
    },
    {
     "condition": "恐惧贪婪指数自极度恐惧区(<25)回升至 >30",
     "met": false,
-    "current": "当前 9（Extreme Fear）",
-    "gap": "近期已探入极度恐惧区，当前 9，还需回升 22 点至 >30"
+    "current": "当前 8（Extreme Fear）",
+    "gap": "近期已探入极度恐惧区，当前 8，还需回升 23 点至 >30"
    }
   ],
   "defense": [
    {
     "condition": "BTC 4H 加权评分 ≤ 30（离场信号）",
     "met": false,
-    "current": "当前 33.9/100",
-    "gap": "距触发还有 3.9 分空间"
+    "current": "当前 47.9/100",
+    "gap": "距触发还有 17.9 分空间"
    },
    {
-    "condition": "BTC 4H 失守第一支撑 $40,000（整数关口）",
+    "condition": "BTC 4H 失守第一支撑 $40,703（前低）",
     "met": false,
-    "current": "参考价 $44,948",
-    "gap": "下跌 11.01% 即触发"
+    "current": "参考价 $43,542",
+    "gap": "下跌 6.52% 即触发"
    },
    {
-    "condition": "BTC 周线失守 200 周均线 $68,829",
+    "condition": "BTC 周线失守 200 周均线 $68,822",
     "met": true,
-    "current": "周线收盘 $44,929，价格/200周均线 = 0.653",
+    "current": "周线收盘 $43,542，价格/200周均线 = 0.633",
     "gap": null
    },
    {
     "condition": "CBBI ≥ 90（周期顶部预警）",
     "met": false,
-    "current": "当前 20.7（偏冷(15-30)）",
-    "gap": "还差 69.3 点"
+    "current": "当前 18.4（偏冷(15-30)）",
+    "gap": "还差 71.6 点"
    },
    {
     "condition": "MVRV > 3（过热区）",
     "met": false,
-    "current": "当前 0.868，历史分位 7.4%",
-    "gap": "还差 2.13"
+    "current": "当前 0.827，历史分位 5.0%",
+    "gap": "还差 2.17"
    },
    {
     "condition": "恐惧贪婪指数 > 75（极度贪婪）",
     "met": false,
-    "current": "当前 9（Extreme Fear）",
-    "gap": "还差 66 点"
+    "current": "当前 8（Extreme Fear）",
+    "gap": "还差 67 点"
    }
   ]
  },
  "prev_compare": {
-  "prev_date": "2026-12-04",
+  "prev_date": "2026-12-05",
   "items": [
    {
     "coin": "BTC",
-    "price_prev": 52850,
-    "price_now": 45118,
-    "price_chg_pct": -14.63,
-    "score_prev": 41.1,
-    "score_now": 33.9,
+    "price_prev": 45118,
+    "price_now": 43640,
+    "price_chg_pct": -3.28,
+    "score_prev": 33.9,
+    "score_now": 47.9,
     "signal_prev": "观望",
     "signal_now": "观望"
    },
    {
     "coin": "ETH",
-    "price_prev": 1610.21,
-    "price_now": 1415.66,
-    "price_chg_pct": -12.08,
-    "score_prev": 47.2,
-    "score_now": 25.6,
-    "signal_prev": "观望",
-    "signal_now": "离场信号"
+    "price_prev": 1415.66,
+    "price_now": 1389.28,
+    "price_chg_pct": -1.86,
+    "score_prev": 25.6,
+    "score_now": 46.1,
+    "signal_prev": "离场信号",
+    "signal_now": "观望"
    },
    {
     "coin": "SOL",
-    "price_prev": 69.14,
-    "price_now": 57.83,
-    "price_chg_pct": -16.36,
-    "score_prev": 44.1,
-    "score_now": 35.4,
+    "price_prev": 57.83,
+    "price_now": 58.68,
+    "price_chg_pct": 1.47,
+    "score_prev": 35.4,
+    "score_now": 47.2,
     "signal_prev": "观望",
     "signal_now": "观望"
    }
